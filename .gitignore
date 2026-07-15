@@ -1,0 +1,26 @@
+# User-owned private material; never commit these paths.
+.ba-writing-private/
+private/
+local-cards/
+references/raw/
+candidates/
+reports/
+audit/
+
+# Generated files and local environments.
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+venv/
+.env
+*.zip
+*.7z
+*.tar
+*.gz
+
+# OS and editor files.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
